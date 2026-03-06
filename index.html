@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 适配移动端 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 个人介绍</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        /* 页面背景和整体布局 */
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 头部样式 */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        /* 主体内容容器 */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* 每个板块的样式 */
+        .section {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+
+        /* 基本信息样式 */
+        .info-list {
+            list-style: none;
+        }
+
+        .info-list li {
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .info-list li strong {
+            display: inline-block;
+            width: 80px;
+            color: #3498db;
+        }
+
+        /* 技能板块样式 */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .skill-item {
+            background-color: #3498db;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 1rem;
+        }
+
+        /* 兴趣爱好样式 */
+        .hobbies {
+            margin-top: 1rem;
+        }
+
+        .hobbies p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* 页脚样式 */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 2rem;
+        }
+
+        /* 响应式调整（手机端） */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .section {
+                padding: 1.5rem;
+            }
+
+            .info-list li strong {
+                width: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部：姓名和标语 -->
+    <header>
+        <h1>张三</h1>
+        <p>热爱生活 · 持续学习 · 保持好奇</p>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <!-- 基本信息板块 -->
+        <section class="section">
+            <h2>基本信息</h2>
+            <ul class="info-list">
+                <li><strong>姓名：</strong>TJR</li>
+                <li><strong>年龄：</strong>20岁</li>
+                <li><strong>职业：</strong>前端开发工程师</li>
+                <li><strong>邮箱：</strong>zhangsan@example.com</li>
+                <li><strong>城市：</strong>北京市</li>
+            </ul>
+        </section>
+
+        <!-- 个人简介板块 -->
+        <section class="section">
+            <h2>个人简介</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8;">
+                我是一名热爱技术的前端开发工程师，拥有3年Web开发经验，熟悉HTML、CSS、JavaScript等前端技术栈，
+                擅长使用Vue.js框架开发交互式网页。我喜欢把复杂的问题简单化，注重用户体验和代码的可维护性。
+                除了工作之外，我也热衷于学习新技术，不断提升自己的专业能力，希望能通过技术创造有价值的产品。
+            </p>
+        </section>
+
+        <!-- 技能板块 -->
+        <section class="section">
+            <h2>我的技能</h2>
+            <div class="skills">
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS3</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">Vue.js</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">响应式开发</div>
+            </div>
+        </section>
+
+        <!-- 兴趣爱好板块 -->
+        <section class="section">
+            <h2>兴趣爱好</h2>
+            <div class="hobbies">
+                <p>📚 阅读：喜欢读技术书籍、科幻小说和人物传记</p>
+                <p>🏃 运动：每周坚持跑步、打羽毛球</p>
+                <p>🎵 音乐：喜欢听轻音乐和民谣，偶尔弹吉他</p>
+                <p>✈️ 旅行：喜欢去不同的城市，体验不同的文化</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2026 张三的个人介绍 | 感谢访问</p>
+    </footer>
+</body>
+</html>
